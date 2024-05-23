@@ -43,7 +43,7 @@ Simulink model files with specific controllers for evaluating individual control
 
 ## ALPHASAT - LQR With Reaction Wheels
 
-Nadir pointing using LQR
+Nadir and Targeting Pointing using LQR
 
 Open up: `test/sm_control/lqr_control_alphasat.slx`
 
