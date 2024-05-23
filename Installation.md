@@ -58,6 +58,15 @@ Before installing, ensure you have the following prerequisites:
 8. Test YALMIP using `yalmiptest`. (You will have to give permission to developer under 'Security & Privacy -> General' several times while its running!! Try to run the commando and give permission until it works. If you accidently delete something run the `install_sedumi -rebuild` again)
 9. Run `startup` (for mex-file recompilation, run `startup('mex')`).
 
+## TROUBLE SHOOT
+If you have 'mex' issue or simulink that doesn't work then make sure you have the right mex compile path:
+<img width="1241" alt="image" src="https://github.com/elomarjc/P8_ACDS/assets/55316370/d0de80eb-fe54-4a00-88f8-4a0ca383f199">
+
+To see if it works do a mex-file recompilation, run `startup('mex')`. 
+
+For MacOS you should get when it works:
+<img width="278" alt="image" src="https://github.com/elomarjc/P8_ACDS/assets/55316370/c81a4a09-1aae-41d4-88cf-7a5c30e0e699">
+
 ## Initialize Environment
 * You are now READY to use the library, visit the [How To Use](https://github.com/aausat/space_simulator/wiki/How-To-Use) page.
 
