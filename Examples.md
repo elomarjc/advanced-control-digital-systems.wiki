@@ -1,6 +1,6 @@
 ## Contents
 1. [ALPHASAT - LQR With Reaction Wheels](#alphasat---lqr-with-reaction-wheels)
-    1. [Nadir pointing using LQR](#nadir-pointing-using-lqr)
+    1. [Nadir and Targeting Pointing using LQR](#nadir-pointing-using-lqr)
     2. [Plots](#plots)
     3. [3D Animation](#3d-animation)
 2. [ALPHASAT - SM With Reaction Wheels](#alphasat---sm-with-reaction-wheels)
