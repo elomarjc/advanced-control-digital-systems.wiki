@@ -66,7 +66,7 @@ To see if it works do a mex-file recompilation, run `startup('mex')`.
 
 For MacOS you should get when it works:
 
-<img width="278" alt="image" src="https://github.com/elomarjc/P8_ACDS/assets/55316370/c81a4a09-1aae-41d4-88cf-7a5c30e0e699">
+<img width="306" alt="image" src="https://github.com/elomarjc/P8_ACDS/assets/55316370/5ca3f530-b12a-490e-ad24-4c4a5fa788a5">
 
 ## Initialize Environment
 * You are now READY to use the library, visit the [How To Use](https://github.com/aausat/space_simulator/wiki/How-To-Use) page.
