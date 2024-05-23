@@ -65,6 +65,7 @@ If you have 'mex' issue or simulink that doesn't work then make sure you have th
 To see if it works do a mex-file recompilation, run `startup('mex')`. 
 
 For MacOS you should get when it works:
+
 <img width="278" alt="image" src="https://github.com/elomarjc/P8_ACDS/assets/55316370/c81a4a09-1aae-41d4-88cf-7a5c30e0e699">
 
 ## Initialize Environment
