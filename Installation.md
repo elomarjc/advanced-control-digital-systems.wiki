@@ -4,8 +4,9 @@
 2. [Windows Installation](#windows-installation)
 3. [Linux Installation](#linux-installation)
 4. [macOS Installation](#macos-installation)
-5. [Initialize Environment](#initialize-environment)
-6. [Directory Structure](#directory-structure)
+5. [TROUBLE SHOOT](#trouble-shoot)
+6. [Initialize Environment](#initialize-environment)
+7. [Directory Structure](#directory-structure)
 
 ## Introduction
 This guide provides precise instructions for installing the AAUSAT3 Simulator, outlining dependencies and setup procedures.
