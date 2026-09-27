@@ -16,7 +16,7 @@
 ## Space Simulator
 We will dive into the blocks within the [`lib/aausat3_lib.slx`](https://github.com/elomarjc/advanced-control-digital-systems/blob/main/space_simulator_wiki_version/lib/aausat3_lib.slx) for simulating a satellite in its environment.
 
-[[/images/orbit.png|AAUSAT3 Space Simulator Library]]
+[[/images/aausat3_lib_overview.png|AAUSAT3 Space Simulator Library]]
 
 For full-scale examples, visit the [Examples](Examples) page.
 
@@ -30,7 +30,7 @@ The model needs an external force (N_ext) and a two-line element (TLE) which is 
 ## AAUSAT3
 Satellite system model of AAUSAT3.
 
-[[/images/sat.jpg|AAUSAT3 System Model]]
+[[/images/aausat3_lib_block.png|AAUSAT3 Satellite System Block]]
 
 N_mt is found under [Actuator Emulation](#actuator-emulation) and TLE under [Orbit and Ephemeris](#orbit-and-ephemeris)
 
@@ -69,7 +69,14 @@ A subsystem block containing blocks pertaining to disturbances.
 [[/images/noise.jpg|Disturbances]]
 
 ### Inside the subsystem:
-> **Subsystem Location:** Open the `Environment Disturbances` subsystem in [`lib/aausat3_lib.slx`](https://github.com/elomarjc/advanced-control-digital-systems/blob/main/space_simulator_wiki_version/lib/aausat3_lib.slx) for aerodynamic drag, solar radiation pressure, and magnetic residual torques.
+
+[[/images/disturbances_subsystem.png|Disturbances Subsystem Overview]]
+
+The disturbances subsystem models:
+* **Magnetic Residual:** Interaction between the spacecraft magnetic residual dipole and Earth's geomagnetic field.
+* **Solar Radiation Pressure (SRP):** Photon momentum transfer exerting torques on the satellite body surfaces.
+* **Aerodynamic Drag:** Upper atmospheric particle interactions dominant in Low Earth Orbit (LEO).
+* **Gravity Gradient:** Differential gravitational pull across non-spherical mass distributions.
 
 ## Math Utilities
 A subsystem block containing math operation blocks.

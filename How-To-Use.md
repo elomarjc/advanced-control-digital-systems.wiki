@@ -10,7 +10,7 @@ Follow these steps to get started:
 
 3. **Open Simulink:** Launch Simulink and open the AAUSAT3 library, [`lib/aausat3_lib.slx`](https://github.com/elomarjc/advanced-control-digital-systems/blob/main/space_simulator_wiki_version/lib/aausat3_lib.slx).
 
-[[/images/orbit.png|AAUSAT3 Orbit Model]]
+[[/images/aausat3_lib_overview.png|AAUSAT3 Simulink Library Overview]]
 
 4. **Copy-Paste Blocks:** Copy and paste the desired blocks from the library to your system for usage.
 

@@ -39,11 +39,15 @@
 
 Simulink model files with specific controllers for evaluating individual controllers.
 
+[[/images/test_folder_overview.png|Test Directory Overview]]
+
 ## ALPHASAT - LQR With Reaction Wheels
 
 Nadir and Targeting Pointing using LQR
 
 Open up: `test/sm_control/lqr_control_alphasat.slx`
+
+[[/images/lqr_control_alphasat_model.png|ALPHASAT LQR Control with Reaction Wheels]]
 
 > **Simulink Model:** [`test/sm_control/lqr_control_alphasat.slx`](https://github.com/elomarjc/advanced-control-digital-systems/blob/main/space_simulator_wiki_version/test/sm_control/lqr_control_alphasat.slx)
 
@@ -63,7 +67,7 @@ Ensure you have installed the add-on 'Simulink 3D Animation' for 3D visualizatio
 
 1. Open the 3D Animation interface:
 
-> **3D Animation Interface:** Launch the Simulink 3D Animation block to initialize the VRML orbit and Earth model.
+[[/images/simulink_3d_animation_interface.png|Simulink 3D Animation Interface]]
 
 2. Left-click on the Earth block to initiate the 3D animation:
 
@@ -71,7 +75,7 @@ Ensure you have installed the add-on 'Simulink 3D Animation' for 3D visualizatio
 
 3. Visualize the 3D animation of the satellite pointing at a red dot on Earth:
 
-[[/images/sat.jpg|Satellite Attitude 3D Visualization]]
+[[/images/satellite_pointing_3d_earth.png|Satellite Pointing at Red Target on Earth]]
 
 ## ALPHASAT - SM With Reaction Wheels
 
