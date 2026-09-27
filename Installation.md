@@ -15,7 +15,7 @@ This guide provides precise instructions for installing the AAUSAT3 Simulator, o
 Before installing, ensure you have the following prerequisites:
 - [SeDuMi](https://github.com/sqlp/sedumi) + Installation Guide at the bottom of the linked page.
 - [YALMIP](http://users.isy.liu.se/johanl/yalmip/) + [Installation Guide](https://yalmip.github.io/tutorial/installation/).
-- [AAUSAT3 library files](https://github.com/aausat/space_simulator/tree/Wiki-Version) (Make sure it is the Wiki-Version branch)
+- [AAUSAT3 library files](https://github.com/elomarjc/advanced-control-digital-systems/tree/main/space_simulator_wiki_version) (Space Simulator library in this repository)
 - MATLAB mex-compatible compiler:
     - [Visual Studio Professional Edition](https://visualstudio.microsoft.com/vs/professional/) (Windows)
     - GCC compiler (Linux)
@@ -61,16 +61,16 @@ Before installing, ensure you have the following prerequisites:
 
 ## TROUBLE SHOOT
 If you have 'mex' issue or simulink that doesn't work then make sure you have the right mex compile path:
-<img width="1241" alt="image" src="https://github.com/elomarjc/P8_ACDS/assets/55316370/d0de80eb-fe54-4a00-88f8-4a0ca383f199">
+[[/images/mex_troubleshoot_path.png|MEX Path Configuration]]
 
 To see if it works do a mex-file recompilation, run `startup('mex')`. 
 
 For MacOS you should get when it works:
 
-<img width="306" alt="image" src="https://github.com/elomarjc/P8_ACDS/assets/55316370/5ca3f530-b12a-490e-ad24-4c4a5fa788a5">
+[[/images/macos_startup_mex_success.png|MacOS Startup MEX Result]]
 
 ## Initialize Environment
-* You are now READY to use the library, visit the [How To Use](https://github.com/aausat/space_simulator/wiki/How-To-Use) page.
+* You are now READY to use the library, visit the [How To Use](How-To-Use) page.
 
 ## Directory Structure
 

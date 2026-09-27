@@ -7,34 +7,34 @@ This format enables quick assessment of the project's progress and areas needing
 
 | **Section**                              | **Status**               |
 |:-----------------------------------------:|:--------------------------:|
-| [ALPHASAT - LQR With Reaction Wheels](https://github.com/aausat/space_simulator/wiki/Examples#alphasat---lqr-with-reaction-wheels) | ✅                        |
-| [ALPHASAT - SM With Reaction Wheels](https://github.com/aausat/space_simulator/wiki/Examples#alphasat---sm-with-reaction-wheels)   | ✅                        |
-| [GOMX3 - SM With Reaction Wheels](https://github.com/aausat/space_simulator/wiki/Examples#gomx3---sm-with-reaction-wheels)         | ❌                        |
-| [LQR Test](https://github.com/aausat/space_simulator/wiki/Examples#lqr-test)                   | ✅                         |
-| [LQR Alphasat](https://github.com/aausat/space_simulator/wiki/Examples#lqr-alphasat)           | ✅                        |
-| [ADS](https://github.com/aausat/space_simulator/wiki/Examples#ads)                             |                          |
+| [ALPHASAT - LQR With Reaction Wheels](Examples#alphasat---lqr-with-reaction-wheels) | ✅                        |
+| [ALPHASAT - SM With Reaction Wheels](Examples#alphasat---sm-with-reaction-wheels)   | ✅                        |
+| [GOMX3 - SM With Reaction Wheels](Examples#gomx3---sm-with-reaction-wheels)         | ❌                        |
+| [LQR Test](Examples#lqr-test)                   | ✅                         |
+| [LQR Alphasat](Examples#lqr-alphasat)           | ✅                        |
+| [ADS](Examples#ads)                             |                          |
 |   - ADS Test                            | ❌                        |
 |   - ADS Test Plot                      | ✅                        |
 |   - ADS Test Simulation                | ❌                        |
-| [Albedo Eclipse](https://github.com/aausat/space_simulator/wiki/Examples#albedo-eclipse)      |                          |
+| [Albedo Eclipse](Examples#albedo-eclipse)      |                          |
 |   - Albedo Test                        | ✅                        |
 |   - Albedo Plot                        | ⚠️ (Partially Works)    |
 |   - Albedo Irradiance Plot            | ❌                        |
 |   - Eclipse Test                       | ✅                        |
 |   - Eclipse Plot                       | ✅                        |
 |   - TOMS Plot                          | ✅                        |
-| [Animation](https://github.com/aausat/space_simulator/wiki/Examples#animation)                 | ✅                        |
-| [B-dot](https://github.com/aausat/space_simulator/wiki/Examples#b-dot)                         |                          |
+| [Animation](Examples#animation)                 | ✅                        |
+| [B-dot](Examples#b-dot)                         |                          |
 |   - B-dot Filter                       | ✅                        |
 |   - B-dot Simulation                   | ❌                        |
 |   - B-dot Test                         | ✅                        |
-| [Disturbance](https://github.com/aausat/space_simulator/wiki/Examples#disturbance)             |                          |
+| [Disturbance](Examples#disturbance)             |                          |
 |   - Disturbance Test                   | ✅                        |
 |   - Disturbance Plot                   | ❌                        |
-| [IGRF](https://github.com/aausat/space_simulator/wiki/Examples#igrf)                           |                          |
+| [IGRF](Examples#igrf)                           |                          |
 |   - IGRF Test                          | ✅                        |
 |   - IGRF Magnitude Plot on IGRF Map    | ❌                        |
-| [SatBall](https://github.com/aausat/space_simulator/wiki/Examples#satball)                     |                          |
+| [SatBall](Examples#satball)                     |                          |
 |   - SatBall Testbed                    | ❌                        |
 |   - Attitude Estimation Data Processing | ❌                        |
 |   - EKF Data Plot                      | ❌                        |

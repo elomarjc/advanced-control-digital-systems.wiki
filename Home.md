@@ -1,4 +1,4 @@
-<img width="400" alt="image" src="https://github.com/aausat/space_simulator/assets/55316370/ac7c4fa7-3924-495c-b51a-3e1ca4102610">
+[[/images/sat.jpg|AAUSAT Space Simulator]]
 
 1. [What Is Space Simulator?](#what-is-space-simulator)
 2. [What Is Space Simulator For?](#what-is-space-simulator-for)
