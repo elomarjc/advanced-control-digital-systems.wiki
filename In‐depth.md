@@ -37,6 +37,8 @@ N_mt is found under [Actuator Emulation](#actuator-emulation) and TLE under [Orb
 ### The hierarchical structure of this block within Simulink:
 
 > **Simulink Model:** Open the AAUSAT3 block in [`lib/aausat3_lib.slx`](https://github.com/elomarjc/advanced-control-digital-systems/blob/main/space_simulator_wiki_version/lib/aausat3_lib.slx) to inspect the complete subsystem architecture.
+>
+> ℹ️ *Billede ikke offentligt tilgængeligt (kræver tilladelse til AAU Satlab repo):* `https://github.com/aausat/space_simulator/assets/55316370/7bd64122-966d-472b-8fa7-1d5865d94371`
 
 * **Orbit, eclipse, albedo, and magnetic field models:** Converts initial time and TLE into simulation time in Julian Date (JD). This information is used by an orbit propagator to calculate the position of the satellite in the ECI.
 * **Ephemeris Models:** Uses the simulation time to calculate positions of Sun, Moon, and the rotation of the ECEF relative to ECI.
@@ -54,6 +56,8 @@ A subsystem block containing blocks pertaining to orbit, ephemeris and more!
 
 ### Inside the subsystem:
 > **Subsystem Location:** Open the `Orbit and Ephemeris` subsystem inside [`lib/aausat3_lib.slx`](https://github.com/elomarjc/advanced-control-digital-systems/blob/main/space_simulator_wiki_version/lib/aausat3_lib.slx) for TLE propagation and ephemeris blocks.
+>
+> ℹ️ *Billede ikke offentligt tilgængeligt (kræver tilladelse til AAU Satlab repo):* `https://github.com/aausat/space_simulator/assets/55316370/2ca78611-8576-4f75-b795-9e9ed32c0355`
 
 ## Dynamics and Kinematics
 A subsystem block containing blocks pertaining to dynamics and kinematics.
@@ -62,6 +66,8 @@ A subsystem block containing blocks pertaining to dynamics and kinematics.
 
 ### Inside the subsystem:
 > **Subsystem Location:** Open the `Dynamics and Kinematics` subsystem in [`lib/aausat3_lib.slx`](https://github.com/elomarjc/advanced-control-digital-systems/blob/main/space_simulator_wiki_version/lib/aausat3_lib.slx) for satellite Euler/quaternion equations of motion.
+>
+> ℹ️ *Billede ikke offentligt tilgængeligt (kræver tilladelse til AAU Satlab repo):* `https://github.com/aausat/space_simulator/assets/55316370/35f947a2-e8f4-47d3-9071-06e770c32bc0`
 
 ## Disturbances
 A subsystem block containing blocks pertaining to disturbances.
@@ -91,9 +97,13 @@ A subsystem block containing math operation blocks.
 - Vector norm, cross product, and dot product
 - Direction cosine matrix (DCM) conversion
 
+> ℹ️ *Billede ikke offentligt tilgængeligt (kræver tilladelse til AAU Satlab repo):* `https://github.com/aausat/space_simulator/assets/55316370/96fb641c-5e18-4837-8ae3-312dddcb5ec6`
+
 **Quaternion operations:**
 - Quaternion multiplication and normalization
 - Quaternion to rotation matrix / Euler angles conversion
+
+> ℹ️ *Billede ikke offentligt tilgængeligt (kræver tilladelse til AAU Satlab repo):* `https://github.com/aausat/space_simulator/assets/55316370/ea1d2ec7-fb25-40b7-95ba-4a818ac893c6`
 
 ## Sensor Emulation
 A subsystem block containing blocks pertaining to sensor emulation.
@@ -102,6 +112,8 @@ A subsystem block containing blocks pertaining to sensor emulation.
 
 ### Inside the subsystem:
 > **Subsystem Location:** Open `Sensor Emulation` in [`lib/aausat3_lib.slx`](https://github.com/elomarjc/advanced-control-digital-systems/blob/main/space_simulator_wiki_version/lib/aausat3_lib.slx) for 3-axis magnetometer, sun sensor, and gyro noise models.
+>
+> ℹ️ *Billede ikke offentligt tilgængeligt (kræver tilladelse til AAU Satlab repo):* `https://github.com/aausat/space_simulator/assets/55316370/af4d1668-2080-4300-afe9-a4b02032929b`
 
 ## Actuator Emulation
 A subsystem block containing blocks pertaining to actuator emulation.
@@ -110,6 +122,8 @@ A subsystem block containing blocks pertaining to actuator emulation.
 
 ### Inside the subsystem:
 > **Subsystem Location:** Open `Actuator Emulation` in [`lib/aausat3_lib.slx`](https://github.com/elomarjc/advanced-control-digital-systems/blob/main/space_simulator_wiki_version/lib/aausat3_lib.slx) for magnetorquer coils and reaction wheel dynamics.
+>
+> ℹ️ *Billede ikke offentligt tilgængeligt (kræver tilladelse til AAU Satlab repo):* `https://github.com/aausat/space_simulator/assets/55316370/11d5a293-e6c8-42bc-ac4e-d0b4354e6ee1`
 
 ## ADS
 A subsystem block containing blocks pertaining to ADS (Attitude Determination System).
@@ -118,6 +132,8 @@ A subsystem block containing blocks pertaining to ADS (Attitude Determination Sy
 
 ### Inside the subsystem:
 > **Subsystem Location:** Open `ADS` in [`lib/aausat3_lib.slx`](https://github.com/elomarjc/advanced-control-digital-systems/blob/main/space_simulator_wiki_version/lib/aausat3_lib.slx) for TRIAD, MEKF, and sensor fusion filters.
+>
+> ℹ️ *Billede ikke offentligt tilgængeligt (kræver tilladelse til AAU Satlab repo):* `https://github.com/aausat/space_simulator/assets/55316370/c13f625a-7db1-4f64-9903-79778b209540`
 
 ## ACS
 A subsystem block containing blocks pertaining to ACS (Attitude Control System).
@@ -126,6 +142,8 @@ A subsystem block containing blocks pertaining to ACS (Attitude Control System).
 
 ### Inside the subsystem:
 > **Subsystem Location:** Open `ACS` in [`lib/aausat3_lib.slx`](https://github.com/elomarjc/advanced-control-digital-systems/blob/main/space_simulator_wiki_version/lib/aausat3_lib.slx) for B-dot detumbling, slide-mode (SM), and LQR attitude controllers.
+>
+> ℹ️ *Billede ikke offentligt tilgængeligt (kræver tilladelse til AAU Satlab repo):* `https://github.com/aausat/space_simulator/assets/55316370/4f77bf39-2696-4ddd-b782-bfb620d03018`
 
 ## Other Model Utilities 
 A subsystem block containing other model utilities blocks.
@@ -134,6 +152,8 @@ A subsystem block containing other model utilities blocks.
 
 ### Inside the subsystem:
 > **Subsystem Location:** Open `Other Model Utilities` in [`lib/aausat3_lib.slx`](https://github.com/elomarjc/advanced-control-digital-systems/blob/main/space_simulator_wiki_version/lib/aausat3_lib.slx) for simulation rate pacing and logging helpers.
+>
+> ℹ️ *Billede ikke offentligt tilgængeligt (kræver tilladelse til AAU Satlab repo):* `https://github.com/aausat/space_simulator/assets/55316370/4c03d811-fdfe-4f48-86ce-25084b6078d0`
 
 ## On-Board Software
 Software system model of Satellite.
@@ -142,6 +162,8 @@ Software system model of Satellite.
 
 ### The hierarchical structure of this block within Simulink:
 > **Subsystem Location:** Open `On-Board Software` in [`lib/aausat3_lib.slx`](https://github.com/elomarjc/advanced-control-digital-systems/blob/main/space_simulator_wiki_version/lib/aausat3_lib.slx) for flight software logic, mode management, and telemetry formatting.
+>
+> ℹ️ *Billede ikke offentligt tilgængeligt (kræver tilladelse til AAU Satlab repo):* `https://github.com/aausat/space_simulator/assets/55316370/05d1efbb-94fd-4756-bd16-31a59a6adbcd`
 
 # :space_invader: :space_invader: :space_invader: :space_invader: :space_invader: :space_invader: :space_invader: :space_invader: :space_invader:
 
